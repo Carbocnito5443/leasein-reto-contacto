@@ -2,6 +2,8 @@
 
 Formulario responsive en HTML, CSS y JavaScript puro, con un endpoint PHP y persistencia real en MySQL. Presenta los errores por campo y muestra **Gracias por contactarnos** al confirmar el guardado.
 
+[Abrir el formulario publicado en Railway](https://leasein-reto-contacto-production.up.railway.app/index.html)
+
 ## Inicio local
 
 Necesitas PHP 8.2+ con `pdo_mysql` y `mbstring`, Composer 2 y MySQL 8. Crea la base `leasein_contacto` con codificación `utf8mb4`.
