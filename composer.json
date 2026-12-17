@@ -1,0 +1,18 @@
+{
+    "name": "leasein-reto/contacto",
+    "description": "Formulario de contacto en PHP y MySQL",
+    "type": "project",
+    "require": {
+        "php": "^8.2",
+        "ext-mbstring": "*",
+        "ext-pdo_mysql": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Contacto\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php tests/registrar_contacto.php"
+    }
+}

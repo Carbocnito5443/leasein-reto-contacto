@@ -1,0 +1,122 @@
+.contact-page {
+  box-sizing: border-box;
+  margin: 0;
+  min-height: 100vh;
+  padding: 44px 24px;
+  display: grid;
+  place-items: center;
+  background: #eef0f9;
+}
+
+.leasein-contact, .leasein-contact * { box-sizing: border-box; }
+.leasein-contact [hidden] { display: none !important; }
+.leasein-contact {
+  --ink: #222746;
+  --muted: #545a71;
+  --accent: #37498f;
+  --error: #a42637;
+  width: min(100%, 1000px);
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, .86fr) minmax(0, 1fr);
+  border-radius: 20px;
+  overflow: hidden;
+  color: var(--ink);
+  background: white;
+  box-shadow: 0 24px 65px #26356419;
+  font-family: 'Aptos', 'Segoe UI', system-ui, sans-serif;
+}
+
+.leasein-contact .contact-intro {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 38px clamp(25px, 4.5vw, 58px) 200px;
+  background: #253366;
+  color: #f9faff;
+}
+.leasein-contact .contact-brand { margin: 0 0 64px; color: #d7defb; font-size: 1.15rem; letter-spacing: -.035em; font-weight: 750; }
+.leasein-contact h1 { margin: 0 0 15px; font-size: clamp(2.12rem, 4.5vw, 3.55rem); letter-spacing: -.07em; line-height: 1.02; }
+.leasein-contact .contact-intro p:last-of-type { margin: 0; color: #e2e7fb; max-width: 25ch; font-size: 1.06rem; line-height: 1.55; }
+
+.leasein-contact .contact-art { position: absolute; bottom: -7px; left: 44%; width: 225px; height: 206px; transform: rotate(-13deg); pointer-events: none; z-index: -1; }
+.leasein-contact .contact-note { position: absolute; right: 31px; bottom: 19px; background: #d6defe; border-radius: 10px 10px 0 0; width: 152px; height: 154px; transform: rotate(12deg); padding: 24px; box-shadow: 0 12px 30px #17244d55; }
+.leasein-contact .contact-note span { display: block; margin-bottom: 11px; height: 4px; border-radius: 4px; background: #768ac7; }
+.leasein-contact .contact-note span:nth-child(2) { width: 82%; }
+.leasein-contact .contact-note span:nth-child(3) { width: 55%; }
+.leasein-contact .contact-envelope { position: absolute; inset: auto 0 0; height: 125px; border-radius: 8px 8px 0 0; background: #7389ce; clip-path: polygon(0 0, 50% 45%, 100% 0, 100% 100%, 0 100%); }
+.leasein-contact .contact-envelope::after { content: ''; position: absolute; inset: 0; background: #a2b3ea; clip-path: polygon(0 100%, 50% 32%, 100% 100%); }
+
+.leasein-contact .contact-panel { padding: 42px clamp(24px, 5vw, 58px); }
+.leasein-contact h2 { margin: 0; font-size: clamp(1.58rem, 3vw, 2.12rem); letter-spacing: -.05em; line-height: 1.1; }
+.leasein-contact .contact-instruction { margin: 9px 0 25px; color: var(--muted); font-size: .94rem; }
+.leasein-contact .contact-field { margin-bottom: 17px; }
+.leasein-contact label { display: block; font-size: .9rem; margin-bottom: 7px; font-weight: 700; }
+.leasein-contact :is(input, textarea) {
+  width: 100%;
+  background: #fafbff;
+  color: var(--ink);
+  padding: 11px 12px;
+  border: 1px solid #aeb7d1;
+  border-radius: 7px;
+  font: inherit;
+  line-height: 1.35;
+}
+.leasein-contact textarea { display: block; min-height: 112px; resize: vertical; }
+.leasein-contact :is(input, textarea)::placeholder { color: #606982; }
+.leasein-contact :is(input, textarea)[aria-invalid="true"] { border-color: var(--error); background: #fff6f7; }
+.leasein-contact :is(input, textarea, button):focus-visible { outline: 2px solid #4a63b5; outline-offset: 3px; }
+.leasein-contact .contact-message { position: relative; }
+.leasein-contact .contact-tip {
+  position: absolute;
+  top: -13px;
+  right: -4px;
+  z-index: 1;
+  margin: 0;
+  padding: 7px 9px;
+  border-radius: 6px;
+  color: white;
+  background: #333e72;
+  box-shadow: 0 6px 16px #1d285631;
+  font-size: .77rem;
+  pointer-events: none;
+}
+.leasein-contact .contact-tip::after { content: ''; position: absolute; top: 100%; right: 13px; border: 5px solid transparent; border-top-color: #333e72; }
+.leasein-contact .contact-message-meta { display: flex; justify-content: flex-end; gap: 10px; }
+.leasein-contact .contact-message-meta .contact-error { margin-right: auto; }
+.leasein-contact .contact-count { white-space: nowrap; margin-top: 6px; color: var(--muted); font-size: .75rem; }
+.leasein-contact .contact-error { margin: 6px 0 0; color: var(--error); font-size: .84rem; font-weight: 650; }
+.leasein-contact .contact-send {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-width: 136px;
+  min-height: 44px;
+  padding: 10px 16px;
+  font: inherit;
+  font-weight: 720;
+  background: var(--accent);
+  color: white;
+  border: 1px solid transparent;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.leasein-contact .contact-send:not(:disabled):hover { background: #293976; }
+.leasein-contact .contact-send:disabled { opacity: .7; cursor: wait; }
+.leasein-contact .contact-status { margin: 12px 0 0; padding: 9px 11px; border-radius: 6px; font-size: .87rem; }
+.leasein-contact .contact-status.contact-error { background: #fff0f2; }
+.leasein-contact .contact-success { color: #145842; background: #e5f3eb; font-weight: 700; }
+
+@media (max-width: 760px) {
+  .contact-page { padding: 22px 14px; align-items: start; }
+  .leasein-contact { grid-template-columns: minmax(0, 1fr); max-width: 540px; }
+  .leasein-contact .contact-intro { padding: 25px 24px 29px; }
+  .leasein-contact .contact-intro p:last-of-type { max-width: 35ch; }
+  .leasein-contact .contact-brand { margin-bottom: 18px; }
+  .leasein-contact .contact-art { display: none; }
+  .leasein-contact .contact-panel { padding: 28px 24px; }
+}
+@media (max-width: 380px) {
+  .leasein-contact .contact-tip { font-size: .72rem; padding: 6px 7px; }
+  .leasein-contact .contact-send { width: 100%; }
+}
